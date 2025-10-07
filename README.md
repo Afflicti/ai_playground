@@ -8,5 +8,5 @@ files:
 
 ## links
 - [rate limist for free tiers](https://ai.google.dev/gemini-api/docs/rate-limits)
-- [generate your gemini api key here](!https://aistudio.google.com/)
+- [generate your gemini api key here](https://aistudio.google.com/)
 - [gemini api dev blog](https://ai.google.dev/gemini-api/docs/quickstart)
